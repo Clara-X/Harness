@@ -12,7 +12,7 @@ import time
 # ============================================================
 # 本地测试时，你可以修改这里接入你的 API
 # ============================================================
-BASE_URL = "http://your-endpoint/v1"   # 填入你的 API endpoint
+BASE_URL = "http://127.0.0.1:8000/v1"  # 填入你的 API endpoint
 API_KEY  = "EMPTY"                     # 填入你的 API key
 MODEL    = "Qwen3-8B"           # 填入你的模型名
 
